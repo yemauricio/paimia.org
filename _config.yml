@@ -7,7 +7,7 @@ description: >-
 baseurl: "" # Keep empty if deploying to custom domain or username.github.io
 url: ""
 markdown: kramdown
-theme: minima
+highlighter: rouge
 plugins:
   - jekyll-feed
   - jekyll-seo-tag

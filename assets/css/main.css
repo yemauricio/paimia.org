@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
 :root {
   --primary: #60346f;
@@ -26,7 +25,7 @@ body {
 }
 
 code, pre {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'Roboto', monospace;
 }
 
 .wrapper {

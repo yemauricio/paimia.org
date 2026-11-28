@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title }}</title>
+  <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
+  {% seo %}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrapper">
+      <a class="site-title" href="{{ "/" | relative_url }}">{{ site.title }}</a>
+      <nav class="site-nav">
+        <a href="{{ "/" | relative_url }}">Home</a>
+        <a href="{{ "/blog.html" | relative_url }}">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-content" aria-label="Content">
+    <div class="wrapper">
+      {{ content }}
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper">
+      <p>&copy; {{ 'now' | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Automatically wraps post images with a copyright overlay tag
+    document.addEventListener("DOMContentLoaded", function () {
+      const postImages = document.querySelectorAll(".post-content img");
+      postImages.forEach(img => {
+        const wrapper = document.createElement("div");
+        wrapper.className = "img-copyright-container";
+        img.parentNode.insertBefore(wrapper, img);
+        wrapper.appendChild(img);
+        
+        const copyrightTag = document.createElement("span");
+        copyrightTag.className = "img-copyright-text";
+        copyrightTag.innerHTML = "&copy; NextGen AI Research. All rights reserved.";
+        wrapper.appendChild(copyrightTag);
+      });
+    });
+  </script>
+</body>
+</html>

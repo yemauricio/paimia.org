@@ -11,7 +11,7 @@ While Transformer architectures currently dominate machine learning workflows, t
 
 Below is a reference image stored inside your repository at `/assets/images/posts/image.png`:
 
-![SNN Architecture Diagram]({{ "/assets/images/posts/image.png" | relative_url }})
+![SNN Architecture Diagram]({{ "/assets/images/PAIMIA.png" | relative_url }})
 
 *Note: The copyright overlay badge at the bottom right of the image is automatically attached by JavaScript at runtime.*
 

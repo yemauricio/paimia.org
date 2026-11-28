@@ -3,7 +3,7 @@ title: PAImia  | homepage
 description: >-
   Pioneering research and strategic consulting on the future of AI 
   beyond Large Language Models and Transformers.
-baseurl: "" # Keep empty if deploying to custom domain or username.github.io
+baseurl: "paimia.org" # Keep empty if deploying to custom domain or username.github.io
 url: ""
 markdown: kramdown
 highlighter: rouge
